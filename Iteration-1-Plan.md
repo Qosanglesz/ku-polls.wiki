@@ -15,4 +15,4 @@ A workable web app that displays poll questions and allows visitors to select a 
 3. The completion of this iteration will be marked by merging the "iteration1" branch into the main branch.
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 1]().
+All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/Qosanglesz/projects/1/views/2).
