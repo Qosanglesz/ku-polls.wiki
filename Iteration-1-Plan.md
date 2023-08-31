@@ -2,13 +2,12 @@
 A workable web app that displays poll questions and allows visitors to select a poll question from a list of responses. The application displays the correct number of "votes" for each choice in the selected poll question. The results are retained even if the application is restarted.
 
 ## Features
-1. Display a list of the most recent poll questions.
-2. Each poll question is linked to a page that displays the question and a list of choices.
-3. Visitor can choose a poll question and vote on it. His/her vote is counted toward the total.
-4. Visitor can see the total votes for each choice on a poll question after voting.
-5. Every poll has a publication date (start date) and is only visible on or after that date.
-6. The poll questions and responses are saved in a database.
-7. The administrator has the ability to add or modify poll questions and choices.
+1. Display a list of poll questions with multiple-choice answers.
+2. Allow visitors to select a poll question and vote for a choice.
+3. Display the total votes for each choice in a poll.
+4. Implement a publication date for polls to be visible only on or after this date.
+5. Enable adding and changing poll questions and choices through the admin interface.
+6. Add at least 2 interesting poll questions and remove default trivial questions.
 
 ## Milestone
 1. Application displays a list of active polls and allows voting on each poll.
