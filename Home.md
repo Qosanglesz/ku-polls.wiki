@@ -7,4 +7,4 @@ KU polls Project documents.
 * [[Iteration 2 Plan]]
 * [[Iteration 3 Plan]]
 * [[Domain Model]]
-* [[Project Board]]
+* [Project Board](https://github.com/users/Qosanglesz/projects/1)
