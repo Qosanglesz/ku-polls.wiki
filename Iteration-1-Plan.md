@@ -7,7 +7,6 @@ A workable web app that displays poll questions and allows visitors to select a 
 3. Display the total votes for each choice in a poll.
 4. Implement a publication date for polls to be visible only on or after this date.
 5. Enable adding and changing poll questions and choices through the admin interface.
-6. Add at least 2 interesting poll questions and remove default trivial questions.
 
 ## Milestone
 1. Application displays a list of active polls and allows voting on each poll.
