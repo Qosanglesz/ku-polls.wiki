@@ -2,6 +2,8 @@
 
 The domain model represents the structure and relationships of key entities within our project. It outlines the main classes and their associations, attributes, and methods.
 
+![Domain Model](https://github.com/Qosanglesz/ku-polls/blob/iteration3/related_picture/domain_models.jpg)
+
 ## User
 
 - **Attributes**: 
