@@ -48,4 +48,4 @@ The domain model represents the structure and relationships of key entities with
 
 ---
 
-### this domain model outlines the core components of our project. Users can vote on Questions by selecting Choices. Each Question can have multiple Choices, and Users' selections (Votes) are recorded in association with both the User and the Choice they selected. The Question class also provides methods for checking its publication status and whether a User can vote on it.
+this domain model outlines the core components of our project. Users can vote on Questions by selecting Choices. Each Question can have multiple Choices, and Users' selections (Votes) are recorded in association with both the User and the Choice they selected. The Question class also provides methods for checking its publication status and whether a User can vote on it.
