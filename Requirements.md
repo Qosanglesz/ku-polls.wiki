@@ -1,5 +1,20 @@
-1. Display a list of poll questions with multiple-choice answers.
-2. Visiter can select a poll question and vote for a choice. His vote is added to the total.
-3. Visitor can see total votes for each choice in a poll.
-4. Each poll has a publication date (start date) & is visible only on or after this date.
-5. Poll questions and choices can be added or changed using the admin interface.
+**Project Requirements:**
+
+**Poll Functionality:**
+1. The application should allow the creation of polls.
+2. Each poll should consist of multiple-choice questions.
+3. Visitors can select a poll question and vote for one choice.
+4. The application should display the total votes for each choice in a poll.
+5. Polls should have a start date for when they become visible.
+6. Polls should have an optional end date for when voting closes.
+7. There should be an admin interface for managing polls.
+8. Admins can add, edit, or delete poll questions and choices.
+
+**User Authentication:**
+1. Users must authenticate (log in) to vote.
+2. Users should have a secure and straightforward login process.
+3. Users can log out securely.
+4. Each authenticated user can cast only one vote per poll.
+5. Authenticated users can change their vote until the poll's end date.
+6. Users should receive visual confirmation of successful login and logout.
+7. Users who've already voted should see their previous choice indicated.
